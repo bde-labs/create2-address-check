@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "create2-address-check"
+version = "0.1.0"
+description = "Offline checker for EIP-1014 CREATE2 addresses, EIP-55 checksums, common hashing mistakes, and ERC-1167 minimal proxy bytes."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+keywords = ["ethereum", "create2", "eip-1014", "erc-1167", "eip-55", "keccak256", "cli", "offline"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = []
+
+[project.scripts]
+create2-address-check = "create2_address_check.cli:main_cli"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/create2-address-check"
+Repository = "https://github.com/bde-labs/create2-address-check"
+Issues = "https://github.com/bde-labs/create2-address-check/issues"
+
+[tool.setuptools.packages.find]
+include = ["create2_address_check*"]
