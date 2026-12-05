@@ -1,0 +1,6 @@
+{
+  "deployer": "0x00000000000000000000000000000000deadbeef",
+  "salt": "0x00000000000000000000000000000000000000000000000000000000cafebabe",
+  "init_code": "0xdeadbeefdeadbeefdeadbeefdeadbeefdeadbeefdeadbeefdeadbeefdeadbeefdeadbeefdeadbeefdeadbeef",
+  "stated_address": "0x1d8bfdc5d46dc4f61d6b6115972536ebe6a8854c"
+}

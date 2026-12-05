@@ -1,0 +1,22 @@
+#!/usr/bin/env bash
+# Runs the tests and the CLI on the made-up samples. Offline, no file writes.
+set -euo pipefail
+cd "$(dirname "$0")"
+export PYTHONDONTWRITEBYTECODE=1
+python3 -B -m unittest discover -s tests -t . -v
+python3 -B -m create2_address_check samples/eip-example-3.json samples/eip-example-5.json samples/clone-canonical.json samples/clone-vanity.json > /dev/null
+for f in sha3-mistake bad-checksum short-salt clone-bad-jump; do
+  set +e
+  python3 -B -m create2_address_check "samples/$f.json" > /dev/null
+  code=$?
+  set -e
+  if [ "$code" -ne 1 ]; then
+    echo "check: samples/$f.json exited $code, expected 1" >&2
+    exit 1
+  fi
+done
+if find . -name __pycache__ | grep -q .; then
+  echo "check: __pycache__ was created" >&2
+  exit 1
+fi
+echo "check: OK"
