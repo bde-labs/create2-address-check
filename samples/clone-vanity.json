@@ -1,0 +1,9 @@
+{
+  "deployer": "0x1111111111111111111111111111111111111111",
+  "salt": "0x0000000000000000000000000000000000000000000000000000000000000001",
+  "init_code_hash": "0xf1ef24180112f5d06346b4a0e5ef0c43f49230de84689297d4c8c6f7f15b1321",
+  "clone": {
+    "implementation": "0x00000000bebebebebebebebebebebebebebebebe",
+    "stated_runtime": "0x363d3d373d3d3d363d6fbebebebebebebebebebebebebebebebe5af43d82803e903d91602757fd5bf3"
+  }
+}
